@@ -62,6 +62,7 @@ Sections ordered alpabetically
 
 #### Elgato Stream Deck
  * [streamdeck-studiocoast-vmix - by MikanseiLaboratory](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix) ![Github Repo Stars](https://img.shields.io/github/stars/MikanseiLaboratory/streamdeck-studiocoast-vmix?style=social) - Stream Deck plugin for vMix (Rust).
+ * [Relay vMix Lite - by Srdjan Kotarlic](https://github.com/srdjankotarlic/stream-deck-mega-pack) ![Github Repo Stars](https://img.shields.io/github/stars/srdjankotarlic/stream-deck-mega-pack?style=social) - Stream Deck plugin for the vMix Web API with 20 free keys: preview/program inputs, cut and fade, overlays 1-2, audio, recording, and streaming status. Windows + macOS, closed source. 120 keys in the $6 Mega Pack. [Free download](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest).
 
 #### MIDI setups
  * [Akai APC Mini / vMix setup by DWAM](https://forums.vmix.com/posts/t9765-Overview-video-Akai-APC-Mini-with-vMix)
