@@ -43,6 +43,7 @@ Sections ordered alpabetically
  * [vMix Training Wiki](http://vmixtraining.com/wiki)
 
 ## Education & Training
+- [vMixGuide](https://vmixguide.xyz/) - vMix download, install fixes, setup and troubleshooting guides.
 
 ### Courses
  * [vMix Master Class - Video Production & Live Streaming - by Paul Richards](https://www.udemy.com/course/vmix-live-streaming/)
